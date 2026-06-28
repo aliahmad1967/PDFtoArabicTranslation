@@ -1,4 +1,4 @@
-# 📄 PDF Translator SaaS
+# 📄 PDF Translator
 
 A Flask-based web application that extracts text from image-based PDFs using OCR, translates the content to multiple languages, and outputs a formatted Word document (.docx).
 
